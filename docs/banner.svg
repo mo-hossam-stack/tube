@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Tube — local video and audio downloader</title>
+  <desc id="desc">Dark banner with a lime play mark and the Tube wordmark.</desc>
+
+  <defs>
+    <clipPath id="frame">
+      <rect width="1280" height="340" rx="24" />
+    </clipPath>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c9f24d" stop-opacity="0.20" />
+      <stop offset="1" stop-color="#c9f24d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#08090b" stop-opacity="0" />
+      <stop offset="1" stop-color="#08090b" stop-opacity="0.92" />
+    </radialGradient>
+    <linearGradient id="hairline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9f24d" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#c9f24d" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#c9f24d" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="340" fill="#08090b" />
+    <rect width="1280" height="340" fill="url(#grid)" />
+    <rect width="1280" height="340" fill="url(#vignette)" />
+    <ellipse cx="640" cy="96" rx="340" ry="150" fill="url(#glow)" />
+
+    <rect x="608" y="52" width="64" height="64" rx="17" fill="#c9f24d" />
+    <path d="M628 98V70L652 84Z" fill="#101406" />
+
+    <text x="640" y="196" text-anchor="middle" fill="#eef1f5"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+      font-size="78" font-weight="700" letter-spacing="-2.5">Tube<tspan fill="#c9f24d">.</tspan></text>
+
+    <text x="640" y="238" text-anchor="middle" fill="#8b939f"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+      font-size="22">Your media. Your machine. No cloud.</text>
+
+    <text x="640" y="282" text-anchor="middle" fill="#626a76"
+      font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace"
+      font-size="15" letter-spacing="1.6">FASTAPI · REACT · SQLITE · YT-DLP · FFMPEG</text>
+
+    <rect y="338" width="1280" height="2" fill="url(#hairline)" />
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="339" rx="23.5" fill="none" stroke="#242a33" />
+</svg>
